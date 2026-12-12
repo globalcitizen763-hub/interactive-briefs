@@ -331,7 +331,7 @@
             </div>
 
             <div class="rounded-xl bg-teal-50/70 border border-teal-200 p-3.5">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-teal-900 mb-1">2-Minute Pre-Dispatch Action</p>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-teal-900 mb-1">Possible Solutions</p>
               <p id="l27InspectorFix" class="text-xs sm:text-sm text-slate-800 leading-relaxed"></p>
             </div>
           </div>
@@ -1306,8 +1306,8 @@
           <p id="popupFlagWhy" class="text-xs sm:text-sm text-slate-800 leading-relaxed"></p>
         </div>
         <div class="rounded-xl bg-teal-50 border border-teal-200 p-3.5">
-          <p class="text-[11px] font-bold uppercase tracking-wider text-teal-900 mb-1">2-Minute Fix Before Arrival</p>
-          <p id="popupFlagFix" class="text-xs sm:text-sm text-slate-800 leading-relaxed"></p>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-teal-900 mb-1">Possible Solutions</p>
+          <p id="popupFlagFix" class="text-xs sm:text-sm text-slate-800 leading-relaxed"></p><div id="popupDurationExample" class="hidden mt-3 rounded-lg border border-slate-300 bg-white overflow-hidden"><div class="bg-slate-100 px-3 py-2 text-xs text-slate-600 border-b border-slate-200">Launch27 · Proposed booking display</div><div class="p-3 text-sm text-slate-800"><div>Duration: <strong>3 hours 30 min (1 Cleaner)</strong></div><div class="mt-2 text-teal-800 font-semibold">+ 1 hour extra-work buffer (conditional)</div><div class="mt-2 pt-2 border-t border-slate-200">Total reserved in schedule: <strong>4 hours 30 min</strong></div></div></div>
         </div>
         <div class="pt-1 flex items-center justify-between gap-2">
           <button id="popupNextFlagBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-semibold hover:bg-slate-800">
@@ -2545,7 +2545,7 @@
           title: "Combination: 3h 30m (1 Cleaner) + Unverified Scope",
           exact: "Duration: 3 hours 30 min (1 Cleaner)  +  Condition: Needs Work  +  Last Pro Clean: Never  +  Standard Clean",
           why: "3h 30m for 1 cleaner might be fine for a routine 2-bed Standard Clean—but when the home's condition 'Needs Work' and it has 'Never' been professionally cleaned, an underestimated duration can spill over and delay the rest of the day's schedule.",
-          fix: "Build the buffer directly into the estimated cleaning Duration—NOT into the arrival window (12:30PM–2:00PM). An arrival window is for travel and logistics, not extra cleaning work, and arriving at the earliest minute of the window is not a substitute for reserving cleaning time. Example for Launch27: show Duration as '3 hours 30 min (up to +1.5h extra-work buffer reserved: never professionally cleaned, condition Needs Work, client chose Standard Clean)'. Importantly, this does NOT mean the extra time will 100% be used—it is a reserve, not a guarantee. It means all sides are warned in advance so the cleaner can work calmly without having to argue or scramble mid-clean."
+          fix: "Reserve extra cleaning time within the daily schedule, not within the arrival window. Inform the cleaner and client in advance. The buffer is conditional: use it only if needed and approved."
         },
         comments: {
           pill: "Comments: 0 + Linked Risks",
@@ -3183,6 +3183,7 @@ el("ideal-l27CloseFooterBtn").addEventListener("click",()=>switchMainView("repli
         el("popupFlagExact").textContent = item.exact;
         el("popupFlagWhy").textContent = item.why;
         el("popupFlagFix").textContent = item.fix;
+        el("popupDurationExample").classList.toggle("hidden", key !== "duration");
         el("l27FlagPopup").classList.remove("hidden");
         lucide.createIcons();
       }
