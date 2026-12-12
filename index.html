@@ -462,7 +462,7 @@
             <button id="ideal-l27TabDetails" type="button" class="px-4 py-2 text-xs font-semibold rounded-t-md border border-b-0 border-slate-200 bg-white text-slate-800 -mb-px">
               Details
             </button>
-            <button id="ideal-l27TabComments" type="button"  class=" px-4 py-2 text-xs font-semibold rounded-t-md text-slate-600 hover:text-slate-900 flex items-center gap-1.5">
+            <button id="ideal-l27TabComments" type="button" style="outline:2px solid #0d9488;outline-offset:-2px;background:#f0fdfa" class=" px-4 py-2 text-xs font-semibold rounded-t-md text-slate-600 hover:text-slate-900 flex items-center gap-1.5">
               <span>Comments</span>
               <span id="ideal-l27CommentsCountBadge" class="inline-flex items-center justify-center px-1.5 py-0.5 rounded-full text-[10px] font-bold bg-teal-700 text-white">1</span>
             </button>
@@ -475,8 +475,8 @@
               <p>BOOKING-ID:<br /><span class="break-all">[redacted]</span></p>
               <p>Name: Client A</p>
               <p>Address: [address redacted] </p>
-              <button type="button"  class=" block w-full text-left rounded px-1 -mx-1 py-0.5 transition-colors">
-                Date / Time: 09/25/2026 at <strong>12:30PM - 2:00PM</strong> 
+              <button type="button"  class="block w-full text-left rounded px-1 -mx-1 py-0.5 bg-teal-50 border border-teal-300 text-teal-900">
+                Date / Time: 09/25/2026 at <strong>12:30PM - 2:00PM</strong><span class="block text-xs font-semibold text-teal-800">Proposed: two cleaners reserved + 1 hour conditional buffer, based on reported condition and cleaning history.</span> 
               </button>
               <p>SMS notifications: On</p>
               <p>Payment Method: stripe</p>
@@ -530,12 +530,12 @@
 
             <!-- Section 5: Frequency, Team, Duration, Team Share (from 21046.jpg) -->
             <div class="space-y-0.5 pt-1">
-              <button type="button"  class=" block w-full text-left rounded px-1 -mx-1 py-0.5 transition-colors">
-                Frequency: <strong>Monthly - 10% Off</strong> 
+              <button type="button"  class="block w-full text-left rounded px-1 -mx-1 py-0.5 bg-teal-50 border border-teal-300 text-teal-900">
+                Frequency: <strong>Monthly - 10% Off</strong><span class="block text-xs font-semibold text-teal-800">Last completed cleaning: date not available in the original booking · verify history</span> 
               </button>
-              <p>Assigned team(s): Assigned cleaner (1)</p>
-              <button type="button"  class=" block w-full text-left rounded px-1 -mx-1 py-0.5 transition-colors">
-                Duration: <strong id="ideal-l27DurationLabel">3 hours 30 min</strong><span class="block text-teal-800 font-medium">Conditional schedule buffer: +1 hour</span><span class="block text-teal-800 font-medium">Total reserved: 4 hours 30 min</span> 
+              <p class="rounded border border-teal-300 bg-teal-50 px-2 py-1 text-teal-900">Assigned team(s): <strong>Alex Morgan &amp; Jamie Taylor (2)</strong> <span class="text-xs">(illustrative names)</span></p>
+              <button type="button"  class="block w-full text-left rounded px-1 -mx-1 py-0.5 bg-teal-50 border border-teal-300 text-teal-900">
+                Duration: <strong id="ideal-l27DurationLabel">3 hours 30 min</strong><span class="block text-teal-800 font-medium">Conditional schedule buffer: +1 hour</span><span class="block text-teal-800 font-medium">Illustrative single-cleaner capacity: 4 hours 30 min; team duration to be confirmed</span> 
               </button>
 
               <p class="font-semibold text-slate-700 pt-3 pb-1">Team Share</p>
@@ -553,7 +553,7 @@
                 <span>1 Comment</span>
               </div>
               <p class="text-xs text-slate-800 leading-relaxed">
-                The client booked a Standard Clean and indicated that the property needs work and has never been professionally cleaned. Additional cleaning time is highly likely to be required. A conditional 60-minute buffer has been reserved in the schedule for additional work, if needed and approved. Booked service remains 3h 30m; total reserved schedule capacity is 4h 30m.
+                The client booked a Standard Clean and indicated that the property needs work and has never been professionally cleaned. Additional cleaning time is highly likely to be required. A conditional 60-minute buffer has been reserved in the schedule for additional work, if needed and approved. Original single-cleaner estimate is 3h 30m; a two-cleaner team is proposed, with team duration and buffer allocation to be confirmed by scheduling.
               </p>
             </div>
           </div>
